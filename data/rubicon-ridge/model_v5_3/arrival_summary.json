@@ -1,0 +1,1095 @@
+{
+ "model": "Rubicon Ridge, working model v5.3 (IN DEVELOPMENT)",
+ "runs": 8064,
+ "complete": true,
+ "J_max": 0.5362,
+ "weighting": "w = exp((J - J_max)/0.05), all runs",
+ "groups": {
+  "baseline": {
+   "runs": 576,
+   "weight": 0.2074,
+   "J_max": 0.5362
+  },
+  "spotting": {
+   "runs": 3456,
+   "weight": 0.7132,
+   "J_max": 0.5146
+  },
+  "westerly": {
+   "runs": 4032,
+   "weight": 0.0794,
+   "J_max": 0.4942
+  }
+ },
+ "by_spot": {
+  "1000m/1min": {
+   "J_max": 0.5116,
+   "weight": 0.1274
+  },
+  "1000m/2min": {
+   "J_max": 0.5146,
+   "weight": 0.1349
+  },
+  "250m/1min": {
+   "J_max": 0.4954,
+   "weight": 0.1314
+  },
+  "250m/2min": {
+   "J_max": 0.5131,
+   "weight": 0.1457
+  },
+  "500m/1min": {
+   "J_max": 0.4997,
+   "weight": 0.1054
+  },
+  "500m/2min": {
+   "J_max": 0.4827,
+   "weight": 0.1016
+  },
+  "none": {
+   "J_max": 0.5362,
+   "weight": 0.2535
+  }
+ },
+ "by_schedule": {
+  "W1_czwn_obs": {
+   "J_max": 0.4886,
+   "weight": 0.3181
+  },
+  "W4_fixed315": {
+   "J_max": 0.5362,
+   "weight": 0.6025
+  },
+  "W8_prewest_obs": {
+   "J_max": 0.4601,
+   "weight": 0.0307
+  },
+  "W9_prewest_315": {
+   "J_max": 0.4942,
+   "weight": 0.0487
+  }
+ },
+ "points": {
+  "Range 2 (RSO)": {
+   "all_runs": {
+    "all": {
+     "p10": "15:30",
+     "median": "15:34",
+     "p90": "15:40",
+     "median_min": 34.0
+    },
+    "runs_ge_11kmh": {
+     "p10": "15:29",
+     "median": "15:33",
+     "p90": "15:35",
+     "median_min": 32.9
+    },
+    "earliest_run": "15:16",
+    "share_by_1528": 0.043,
+    "share_by_1530": 0.116,
+    "share_by_1535": 0.613,
+    "share_by_1545": 0.944,
+    "share_by_1600": 1.0,
+    "dist_m_at_1528": {
+     "p10": 561,
+     "median": 903,
+     "p90": 956
+    }
+   },
+   "baseline": {
+    "all": {
+     "p10": "15:33",
+     "median": "15:38",
+     "p90": "15:50",
+     "median_min": 38.4
+    },
+    "runs_ge_11kmh": {
+     "p10": "15:31",
+     "median": "15:34",
+     "p90": "15:37",
+     "median_min": 34.3
+    },
+    "earliest_run": "15:31",
+    "share_by_1528": 0.0,
+    "share_by_1530": 0.0,
+    "share_by_1535": 0.227,
+    "share_by_1545": 0.76,
+    "share_by_1600": 1.0,
+    "dist_m_at_1528": {
+     "p10": 688,
+     "median": 956,
+     "p90": 956
+    }
+   },
+   "spotting": {
+    "all": {
+     "p10": "15:30",
+     "median": "15:34",
+     "p90": "15:37",
+     "median_min": 33.5
+    },
+    "runs_ge_11kmh": {
+     "p10": "15:30",
+     "median": "15:33",
+     "p90": "15:35",
+     "median_min": 32.7
+    },
+    "earliest_run": "15:28",
+    "share_by_1528": 0.0,
+    "share_by_1530": 0.097,
+    "share_by_1535": 0.714,
+    "share_by_1545": 0.994,
+    "share_by_1600": 1.0,
+    "dist_m_at_1528": {
+     "p10": 674,
+     "median": 956,
+     "p90": 956
+    }
+   },
+   "westerly": {
+    "all": {
+     "p10": "15:20",
+     "median": "15:28",
+     "p90": "15:42",
+     "median_min": 27.6
+    },
+    "runs_ge_11kmh": {
+     "p10": "15:18",
+     "median": "15:21",
+     "p90": "15:25",
+     "median_min": 21.1
+    },
+    "earliest_run": "15:16",
+    "share_by_1528": 0.537,
+    "share_by_1530": 0.591,
+    "share_by_1535": 0.711,
+    "share_by_1545": 0.979,
+    "share_by_1600": 1.0,
+    "dist_m_at_1528": {
+     "p10": 17,
+     "median": 17,
+     "p90": 438
+    }
+   },
+   "by_spot_W1W4": {
+    "1000m/1min": {
+     "all": {
+      "p10": "15:29",
+      "median": "15:32",
+      "p90": "15:35",
+      "median_min": 31.9
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:29",
+      "median": "15:31",
+      "p90": "15:33",
+      "median_min": 30.9
+     },
+     "earliest_run": "15:28",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.253,
+     "share_by_1535": 0.89,
+     "share_by_1545": 0.985,
+     "share_by_1600": 1.0,
+     "dist_m_at_1528": {
+      "p10": 687,
+      "median": 956,
+      "p90": 956
+     }
+    },
+    "1000m/2min": {
+     "all": {
+      "p10": "15:30",
+      "median": "15:33",
+      "p90": "15:36",
+      "median_min": 32.9
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:30",
+      "median": "15:32",
+      "p90": "15:34",
+      "median_min": 31.9
+     },
+     "earliest_run": "15:29",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.113,
+     "share_by_1535": 0.815,
+     "share_by_1545": 0.981,
+     "share_by_1600": 1.0,
+     "dist_m_at_1528": {
+      "p10": 688,
+      "median": 956,
+      "p90": 956
+     }
+    },
+    "250m/1min": {
+     "all": {
+      "p10": "15:31",
+      "median": "15:34",
+      "p90": "15:36",
+      "median_min": 33.7
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:31",
+      "median": "15:33",
+      "p90": "15:35",
+      "median_min": 33.3
+     },
+     "earliest_run": "15:30",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.0,
+     "share_by_1535": 0.696,
+     "share_by_1545": 1.0,
+     "share_by_1600": 1.0,
+     "dist_m_at_1528": {
+      "p10": 616,
+      "median": 956,
+      "p90": 956
+     }
+    },
+    "250m/2min": {
+     "all": {
+      "p10": "15:33",
+      "median": "15:36",
+      "p90": "15:39",
+      "median_min": 36.3
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:31",
+      "median": "15:34",
+      "p90": "15:37",
+      "median_min": 34.1
+     },
+     "earliest_run": "15:31",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.0,
+     "share_by_1535": 0.305,
+     "share_by_1545": 1.0,
+     "share_by_1600": 1.0,
+     "dist_m_at_1528": {
+      "p10": 688,
+      "median": 956,
+      "p90": 956
+     }
+    },
+    "500m/1min": {
+     "all": {
+      "p10": "15:30",
+      "median": "15:32",
+      "p90": "15:34",
+      "median_min": 31.9
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:30",
+      "median": "15:32",
+      "p90": "15:34",
+      "median_min": 31.7
+     },
+     "earliest_run": "15:29",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.22,
+     "share_by_1535": 0.962,
+     "share_by_1545": 1.0,
+     "share_by_1600": 1.0,
+     "dist_m_at_1528": {
+      "p10": 438,
+      "median": 956,
+      "p90": 956
+     }
+    },
+    "500m/2min": {
+     "all": {
+      "p10": "15:32",
+      "median": "15:34",
+      "p90": "15:36",
+      "median_min": 33.8
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:31",
+      "median": "15:33",
+      "p90": "15:35",
+      "median_min": 33.2
+     },
+     "earliest_run": "15:31",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.0,
+     "share_by_1535": 0.662,
+     "share_by_1545": 1.0,
+     "share_by_1600": 1.0,
+     "dist_m_at_1528": {
+      "p10": 688,
+      "median": 956,
+      "p90": 956
+     }
+    },
+    "none": {
+     "all": {
+      "p10": "15:33",
+      "median": "15:38",
+      "p90": "15:50",
+      "median_min": 38.4
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:31",
+      "median": "15:34",
+      "p90": "15:37",
+      "median_min": 34.3
+     },
+     "earliest_run": "15:31",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.0,
+     "share_by_1535": 0.227,
+     "share_by_1545": 0.76,
+     "share_by_1600": 1.0,
+     "dist_m_at_1528": {
+      "p10": 688,
+      "median": 956,
+      "p90": 956
+     }
+    }
+   }
+  },
+  "Range 15 (RSO)": {
+   "all_runs": {
+    "all": {
+     "p10": "15:30",
+     "median": "15:34",
+     "p90": "15:43",
+     "median_min": 34.5
+    },
+    "runs_ge_11kmh": {
+     "p10": "15:30",
+     "median": "15:34",
+     "p90": "15:37",
+     "median_min": 33.7
+    },
+    "earliest_run": "15:17",
+    "share_by_1528": 0.038,
+    "share_by_1530": 0.087,
+    "share_by_1535": 0.543,
+    "share_by_1545": 0.915,
+    "share_by_1600": 0.991,
+    "dist_m_at_1528": {
+     "p10": 757,
+     "median": 1078,
+     "p90": 1132
+    }
+   },
+   "baseline": {
+    "all": {
+     "p10": "15:34",
+     "median": "15:41",
+     "p90": "15:57",
+     "median_min": 40.7
+    },
+    "runs_ge_11kmh": {
+     "p10": "15:32",
+     "median": "15:36",
+     "p90": "15:39",
+     "median_min": 36.1
+    },
+    "earliest_run": "15:32",
+    "share_by_1528": 0.0,
+    "share_by_1530": 0.0,
+    "share_by_1535": 0.111,
+    "share_by_1545": 0.654,
+    "share_by_1600": 0.958,
+    "dist_m_at_1528": {
+     "p10": 863,
+     "median": 1132,
+     "p90": 1132
+    }
+   },
+   "spotting": {
+    "all": {
+     "p10": "15:30",
+     "median": "15:34",
+     "p90": "15:38",
+     "median_min": 33.8
+    },
+    "runs_ge_11kmh": {
+     "p10": "15:30",
+     "median": "15:33",
+     "p90": "15:36",
+     "median_min": 33.1
+    },
+    "earliest_run": "15:29",
+    "share_by_1528": 0.0,
+    "share_by_1530": 0.061,
+    "share_by_1535": 0.656,
+    "share_by_1545": 1.0,
+    "share_by_1600": 1.0,
+    "dist_m_at_1528": {
+     "p10": 863,
+     "median": 1132,
+     "p90": 1132
+    }
+   },
+   "westerly": {
+    "all": {
+     "p10": "15:21",
+     "median": "15:29",
+     "p90": "15:47",
+     "median_min": 29.0
+    },
+    "runs_ge_11kmh": {
+     "p10": "15:19",
+     "median": "15:22",
+     "p90": "15:26",
+     "median_min": 21.9
+    },
+    "earliest_run": "15:17",
+    "share_by_1528": 0.476,
+    "share_by_1530": 0.552,
+    "share_by_1535": 0.649,
+    "share_by_1545": 0.828,
+    "share_by_1600": 1.0,
+    "dist_m_at_1528": {
+     "p10": 17,
+     "median": 96,
+     "p90": 612
+    }
+   },
+   "by_spot_W1W4": {
+    "1000m/1min": {
+     "all": {
+      "p10": "15:29",
+      "median": "15:31",
+      "p90": "15:34",
+      "median_min": 31.4
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:29",
+      "median": "15:31",
+      "p90": "15:33",
+      "median_min": 31.1
+     },
+     "earliest_run": "15:29",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.248,
+     "share_by_1535": 0.961,
+     "share_by_1545": 1.0,
+     "share_by_1600": 1.0,
+     "dist_m_at_1528": {
+      "p10": 863,
+      "median": 1132,
+      "p90": 1132
+     }
+    },
+    "1000m/2min": {
+     "all": {
+      "p10": "15:30",
+      "median": "15:33",
+      "p90": "15:35",
+      "median_min": 32.5
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:30",
+      "median": "15:32",
+      "p90": "15:34",
+      "median_min": 32.1
+     },
+     "earliest_run": "15:30",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.052,
+     "share_by_1535": 0.885,
+     "share_by_1545": 1.0,
+     "share_by_1600": 1.0,
+     "dist_m_at_1528": {
+      "p10": 863,
+      "median": 1132,
+      "p90": 1132
+     }
+    },
+    "250m/1min": {
+     "all": {
+      "p10": "15:32",
+      "median": "15:35",
+      "p90": "15:37",
+      "median_min": 34.8
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:32",
+      "median": "15:34",
+      "p90": "15:36",
+      "median_min": 34.0
+     },
+     "earliest_run": "15:31",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.0,
+     "share_by_1535": 0.541,
+     "share_by_1545": 1.0,
+     "share_by_1600": 1.0,
+     "dist_m_at_1528": {
+      "p10": 793,
+      "median": 1132,
+      "p90": 1132
+     }
+    },
+    "250m/2min": {
+     "all": {
+      "p10": "15:34",
+      "median": "15:38",
+      "p90": "15:41",
+      "median_min": 38.0
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:32",
+      "median": "15:36",
+      "p90": "15:38",
+      "median_min": 35.6
+     },
+     "earliest_run": "15:32",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.0,
+     "share_by_1535": 0.132,
+     "share_by_1545": 1.0,
+     "share_by_1600": 1.0,
+     "dist_m_at_1528": {
+      "p10": 863,
+      "median": 1132,
+      "p90": 1132
+     }
+    },
+    "500m/1min": {
+     "all": {
+      "p10": "15:30",
+      "median": "15:32",
+      "p90": "15:35",
+      "median_min": 32.5
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:30",
+      "median": "15:32",
+      "p90": "15:34",
+      "median_min": 32.1
+     },
+     "earliest_run": "15:30",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.053,
+     "share_by_1535": 0.884,
+     "share_by_1545": 1.0,
+     "share_by_1600": 1.0,
+     "dist_m_at_1528": {
+      "p10": 614,
+      "median": 1132,
+      "p90": 1132
+     }
+    },
+    "500m/2min": {
+     "all": {
+      "p10": "15:32",
+      "median": "15:34",
+      "p90": "15:37",
+      "median_min": 34.5
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:32",
+      "median": "15:34",
+      "p90": "15:36",
+      "median_min": 33.9
+     },
+     "earliest_run": "15:32",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.0,
+     "share_by_1535": 0.562,
+     "share_by_1545": 1.0,
+     "share_by_1600": 1.0,
+     "dist_m_at_1528": {
+      "p10": 863,
+      "median": 1132,
+      "p90": 1132
+     }
+    },
+    "none": {
+     "all": {
+      "p10": "15:34",
+      "median": "15:41",
+      "p90": "15:57",
+      "median_min": 40.7
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:32",
+      "median": "15:36",
+      "p90": "15:39",
+      "median_min": 36.1
+     },
+     "earliest_run": "15:32",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.0,
+     "share_by_1535": 0.111,
+     "share_by_1545": 0.654,
+     "share_by_1600": 0.958,
+     "dist_m_at_1528": {
+      "p10": 863,
+      "median": 1132,
+      "p90": 1132
+     }
+    }
+   }
+  },
+  "Road head": {
+   "all_runs": {
+    "all": {
+     "p10": "15:30",
+     "median": "15:34",
+     "p90": "15:42",
+     "median_min": 34.2
+    },
+    "runs_ge_11kmh": {
+     "p10": "15:30",
+     "median": "15:34",
+     "p90": "15:37",
+     "median_min": 33.5
+    },
+    "earliest_run": "15:17",
+    "share_by_1528": 0.038,
+    "share_by_1530": 0.103,
+    "share_by_1535": 0.569,
+    "share_by_1545": 0.923,
+    "share_by_1600": 0.993,
+    "dist_m_at_1528": {
+     "p10": 740,
+     "median": 1061,
+     "p90": 1115
+    }
+   },
+   "baseline": {
+    "all": {
+     "p10": "15:34",
+     "median": "15:40",
+     "p90": "15:55",
+     "median_min": 40.4
+    },
+    "runs_ge_11kmh": {
+     "p10": "15:32",
+     "median": "15:36",
+     "p90": "15:38",
+     "median_min": 35.6
+    },
+    "earliest_run": "15:31",
+    "share_by_1528": 0.0,
+    "share_by_1530": 0.0,
+    "share_by_1535": 0.119,
+    "share_by_1545": 0.672,
+    "share_by_1600": 0.965,
+    "dist_m_at_1528": {
+     "p10": 846,
+     "median": 1115,
+     "p90": 1115
+    }
+   },
+   "spotting": {
+    "all": {
+     "p10": "15:30",
+     "median": "15:34",
+     "p90": "15:38",
+     "median_min": 33.5
+    },
+    "runs_ge_11kmh": {
+     "p10": "15:30",
+     "median": "15:33",
+     "p90": "15:36",
+     "median_min": 33.1
+    },
+    "earliest_run": "15:29",
+    "share_by_1528": 0.0,
+    "share_by_1530": 0.083,
+    "share_by_1535": 0.693,
+    "share_by_1545": 1.0,
+    "share_by_1600": 1.0,
+    "dist_m_at_1528": {
+     "p10": 846,
+     "median": 1115,
+     "p90": 1115
+    }
+   },
+   "westerly": {
+    "all": {
+     "p10": "15:21",
+     "median": "15:29",
+     "p90": "15:46",
+     "median_min": 28.5
+    },
+    "runs_ge_11kmh": {
+     "p10": "15:19",
+     "median": "15:22",
+     "p90": "15:26",
+     "median_min": 21.8
+    },
+    "earliest_run": "15:17",
+    "share_by_1528": 0.476,
+    "share_by_1530": 0.547,
+    "share_by_1535": 0.636,
+    "share_by_1545": 0.888,
+    "share_by_1600": 1.0,
+    "dist_m_at_1528": {
+     "p10": 16,
+     "median": 80,
+     "p90": 598
+    }
+   },
+   "by_spot_W1W4": {
+    "1000m/1min": {
+     "all": {
+      "p10": "15:29",
+      "median": "15:31",
+      "p90": "15:34",
+      "median_min": 31.2
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:29",
+      "median": "15:31",
+      "p90": "15:33",
+      "median_min": 30.9
+     },
+     "earliest_run": "15:29",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.284,
+     "share_by_1535": 0.993,
+     "share_by_1545": 1.0,
+     "share_by_1600": 1.0,
+     "dist_m_at_1528": {
+      "p10": 846,
+      "median": 1115,
+      "p90": 1115
+     }
+    },
+    "1000m/2min": {
+     "all": {
+      "p10": "15:30",
+      "median": "15:32",
+      "p90": "15:35",
+      "median_min": 32.4
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:30",
+      "median": "15:32",
+      "p90": "15:34",
+      "median_min": 31.9
+     },
+     "earliest_run": "15:30",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.091,
+     "share_by_1535": 0.923,
+     "share_by_1545": 1.0,
+     "share_by_1600": 1.0,
+     "dist_m_at_1528": {
+      "p10": 846,
+      "median": 1115,
+      "p90": 1115
+     }
+    },
+    "250m/1min": {
+     "all": {
+      "p10": "15:32",
+      "median": "15:35",
+      "p90": "15:37",
+      "median_min": 34.6
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:31",
+      "median": "15:34",
+      "p90": "15:36",
+      "median_min": 33.8
+     },
+     "earliest_run": "15:31",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.0,
+     "share_by_1535": 0.563,
+     "share_by_1545": 1.0,
+     "share_by_1600": 1.0,
+     "dist_m_at_1528": {
+      "p10": 775,
+      "median": 1115,
+      "p90": 1115
+     }
+    },
+    "250m/2min": {
+     "all": {
+      "p10": "15:34",
+      "median": "15:38",
+      "p90": "15:41",
+      "median_min": 37.6
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:32",
+      "median": "15:35",
+      "p90": "15:38",
+      "median_min": 35.5
+     },
+     "earliest_run": "15:31",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.0,
+     "share_by_1535": 0.146,
+     "share_by_1545": 1.0,
+     "share_by_1600": 1.0,
+     "dist_m_at_1528": {
+      "p10": 846,
+      "median": 1115,
+      "p90": 1115
+     }
+    },
+    "500m/1min": {
+     "all": {
+      "p10": "15:30",
+      "median": "15:32",
+      "p90": "15:34",
+      "median_min": 32.1
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:30",
+      "median": "15:32",
+      "p90": "15:34",
+      "median_min": 31.9
+     },
+     "earliest_run": "15:30",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.113,
+     "share_by_1535": 0.95,
+     "share_by_1545": 1.0,
+     "share_by_1600": 1.0,
+     "dist_m_at_1528": {
+      "p10": 597,
+      "median": 1115,
+      "p90": 1115
+     }
+    },
+    "500m/2min": {
+     "all": {
+      "p10": "15:32",
+      "median": "15:34",
+      "p90": "15:36",
+      "median_min": 34.0
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:32",
+      "median": "15:34",
+      "p90": "15:36",
+      "median_min": 33.7
+     },
+     "earliest_run": "15:31",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.0,
+     "share_by_1535": 0.623,
+     "share_by_1545": 1.0,
+     "share_by_1600": 1.0,
+     "dist_m_at_1528": {
+      "p10": 846,
+      "median": 1115,
+      "p90": 1115
+     }
+    },
+    "none": {
+     "all": {
+      "p10": "15:34",
+      "median": "15:40",
+      "p90": "15:55",
+      "median_min": 40.4
+     },
+     "runs_ge_11kmh": {
+      "p10": "15:32",
+      "median": "15:36",
+      "p90": "15:38",
+      "median_min": 35.6
+     },
+     "earliest_run": "15:31",
+     "share_by_1528": 0.0,
+     "share_by_1530": 0.0,
+     "share_by_1535": 0.119,
+     "share_by_1545": 0.672,
+     "share_by_1600": 0.965,
+     "dist_m_at_1528": {
+      "p10": 846,
+      "median": 1115,
+      "p90": 1115
+     }
+    }
+   }
+  }
+ },
+ "goes_1520": {
+  "baseline": {
+   "model_mw_median_weighted": 6,
+   "observed_mw": 0.0,
+   "note": "GOES-18 read 0 MW at 15:20 through cloud flagged 96-100%; indicative only"
+  },
+  "spotting": {
+   "model_mw_median_weighted": 0,
+   "observed_mw": 0.0,
+   "note": "GOES-18 read 0 MW at 15:20 through cloud flagged 96-100%; indicative only"
+  },
+  "westerly": {
+   "model_mw_median_weighted": 2362,
+   "observed_mw": 0.0,
+   "note": "GOES-18 read 0 MW at 15:20 through cloud flagged 96-100%; indicative only"
+  }
+ },
+ "best_runs": [
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:31|W4_fixed315|O-1a|x0.5|sb0.75|steady|sp0d0",
+   "jaccard": 0.5362,
+   "group": "baseline",
+   "spot": "none",
+   "head_ros_kmh_mean_0_30": 3.51,
+   "stop_time": "16:30",
+   "arr_scar|Range 2 (RSO)": 47.87,
+   "arr_scar|Range 15 (RSO)": 51.42,
+   "arr_scar|Road head": 51.74
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:31|W4_fixed315|O-1b|x0.5|sb0.75|steady|sp0d0",
+   "jaccard": 0.5362,
+   "group": "baseline",
+   "spot": "none",
+   "head_ros_kmh_mean_0_30": 4.65,
+   "stop_time": "16:15",
+   "arr_scar|Range 2 (RSO)": 43.54,
+   "arr_scar|Range 15 (RSO)": 46.21,
+   "arr_scar|Road head": 46.44
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:27|W4_fixed315|O-1b|x0.5|sb0.75|steady|sp0d0",
+   "jaccard": 0.5362,
+   "group": "baseline",
+   "spot": "none",
+   "head_ros_kmh_mean_0_30": 4.66,
+   "stop_time": "16:11",
+   "arr_scar|Range 2 (RSO)": 40.19,
+   "arr_scar|Range 15 (RSO)": 42.86,
+   "arr_scar|Road head": 42.4
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:29|W4_fixed315|O-1a|x0.5|sb0.75|steady|sp0d0",
+   "jaccard": 0.536,
+   "group": "baseline",
+   "spot": "none",
+   "head_ros_kmh_mean_0_30": 3.52,
+   "stop_time": "16:28",
+   "arr_scar|Range 2 (RSO)": 45.86,
+   "arr_scar|Range 15 (RSO)": 50.33,
+   "arr_scar|Road head": 49.71
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:27|W4_fixed315|O-1b|x1.5|sb0.75|steady|sp0d0",
+   "jaccard": 0.536,
+   "group": "baseline",
+   "spot": "none",
+   "head_ros_kmh_mean_0_30": 13.98,
+   "stop_time": "15:41",
+   "arr_scar|Range 2 (RSO)": 30.88,
+   "arr_scar|Range 15 (RSO)": 31.75,
+   "arr_scar|Road head": 31.62
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:27|W4_fixed315|O-1b|x1.0|sb0.75|steady|sp0d0",
+   "jaccard": 0.536,
+   "group": "baseline",
+   "spot": "none",
+   "head_ros_kmh_mean_0_30": 9.32,
+   "stop_time": "15:48",
+   "arr_scar|Range 2 (RSO)": 33.2,
+   "arr_scar|Range 15 (RSO)": 34.52,
+   "arr_scar|Road head": 34.31
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:27|W4_fixed315|O-1a|x1.0|sb0.75|steady|sp0d0",
+   "jaccard": 0.536,
+   "group": "baseline",
+   "spot": "none",
+   "head_ros_kmh_mean_0_30": 7.04,
+   "stop_time": "15:55",
+   "arr_scar|Range 2 (RSO)": 35.47,
+   "arr_scar|Range 15 (RSO)": 37.22,
+   "arr_scar|Road head": 36.93
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:27|W4_fixed315|O-1a|x1.5|sb0.75|steady|sp0d0",
+   "jaccard": 0.536,
+   "group": "baseline",
+   "spot": "none",
+   "head_ros_kmh_mean_0_30": 10.56,
+   "stop_time": "15:46",
+   "arr_scar|Range 2 (RSO)": 32.39,
+   "arr_scar|Range 15 (RSO)": 33.55,
+   "arr_scar|Road head": 33.37
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:27|W4_fixed315|O-1a|x0.5|sb0.75|steady|sp0d0",
+   "jaccard": 0.536,
+   "group": "baseline",
+   "spot": "none",
+   "head_ros_kmh_mean_0_30": 3.52,
+   "stop_time": "16:26",
+   "arr_scar|Range 2 (RSO)": 44.76,
+   "arr_scar|Range 15 (RSO)": 48.31,
+   "arr_scar|Road head": 47.69
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:31|W4_fixed315|O-1a|x1.0|sb0.75|steady|sp0d0",
+   "jaccard": 0.5358,
+   "group": "baseline",
+   "spot": "none",
+   "head_ros_kmh_mean_0_30": 7.02,
+   "stop_time": "15:59",
+   "arr_scar|Range 2 (RSO)": 39.05,
+   "arr_scar|Range 15 (RSO)": 40.8,
+   "arr_scar|Road head": 40.95
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:29|W4_fixed315|O-1b|x0.5|sb0.75|steady|sp0d0",
+   "jaccard": 0.5357,
+   "group": "baseline",
+   "spot": "none",
+   "head_ros_kmh_mean_0_30": 4.65,
+   "stop_time": "16:13",
+   "arr_scar|Range 2 (RSO)": 41.52,
+   "arr_scar|Range 15 (RSO)": 44.88,
+   "arr_scar|Road head": 44.42
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:29|W4_fixed315|O-1a|x1.0|sb0.75|steady|sp0d0",
+   "jaccard": 0.5357,
+   "group": "baseline",
+   "spot": "none",
+   "head_ros_kmh_mean_0_30": 7.03,
+   "stop_time": "15:57",
+   "arr_scar|Range 2 (RSO)": 37.04,
+   "arr_scar|Range 15 (RSO)": 39.23,
+   "arr_scar|Road head": 38.94
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:31|W4_fixed315|O-1b|x1.0|sb0.75|steady|sp0d0",
+   "jaccard": 0.5355,
+   "group": "baseline",
+   "spot": "none",
+   "head_ros_kmh_mean_0_30": 9.3,
+   "stop_time": "15:52",
+   "arr_scar|Range 2 (RSO)": 36.89,
+   "arr_scar|Range 15 (RSO)": 38.22,
+   "arr_scar|Road head": 38.32
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:29|W4_fixed315|O-1b|x1.0|sb0.75|steady|sp0d0",
+   "jaccard": 0.5353,
+   "group": "baseline",
+   "spot": "none",
+   "head_ros_kmh_mean_0_30": 9.31,
+   "stop_time": "15:50",
+   "arr_scar|Range 2 (RSO)": 34.89,
+   "arr_scar|Range 15 (RSO)": 36.53,
+   "arr_scar|Road head": 36.31
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:31|W4_fixed315|O-1a|x1.5|sb0.75|steady|sp0d0",
+   "jaccard": 0.5353,
+   "group": "baseline",
+   "spot": "none",
+   "head_ros_kmh_mean_0_30": 10.54,
+   "stop_time": "15:50",
+   "arr_scar|Range 2 (RSO)": 36.12,
+   "arr_scar|Range 15 (RSO)": 37.29,
+   "arr_scar|Road head": 37.38
+  }
+ ]
+}
