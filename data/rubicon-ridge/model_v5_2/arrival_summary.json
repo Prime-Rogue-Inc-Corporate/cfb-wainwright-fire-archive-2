@@ -1,0 +1,772 @@
+{
+ "model": "Rubicon Ridge, working model v5.2",
+ "runs": 3360,
+ "complete": true,
+ "J_max": 0.5364,
+ "weighting": {
+  "scar": "w = exp((J - J_max)/0.05), all runs",
+  "decline": "scar weight x GOES-18 15:40/15:30 and 15:50/15:30 ratio term (sensitivity)"
+ },
+ "points": {
+  "Range 2 (RSO)": {
+   "weight": {
+    "p10": "15:33",
+    "median": "15:37",
+    "p90": "15:50",
+    "median_min": 37.3
+   },
+   "weight_decline": {
+    "p10": "15:31",
+    "median": "15:39",
+    "p90": "15:44",
+    "median_min": 38.9
+   },
+   "by_ros_mult": {
+    "0.5": {
+     "p10": "15:43",
+     "median": "15:49",
+     "p90": "15:59",
+     "median_min": 48.7
+    },
+    "1.0": {
+     "p10": "15:35",
+     "median": "15:39",
+     "p90": "15:46",
+     "median_min": 38.6
+    },
+    "1.25": {
+     "p10": "15:34",
+     "median": "15:37",
+     "p90": "15:42",
+     "median_min": 36.5
+    },
+    "1.5": {
+     "p10": "15:32",
+     "median": "15:35",
+     "p90": "15:39",
+     "median_min": 35.2
+    },
+    "1.75": {
+     "p10": "15:31",
+     "median": "15:34",
+     "p90": "15:38",
+     "median_min": 34.1
+    }
+   },
+   "by_schedule": {
+    "W1_czwn_obs": {
+     "p10": "15:33",
+     "median": "15:36",
+     "p90": "15:47",
+     "median_min": 36.4
+    },
+    "W2_fixed300": {
+     "p10": "15:32",
+     "median": "15:36",
+     "p90": "15:47",
+     "median_min": 36.2
+    },
+    "W3_fixed310": {
+     "p10": "15:34",
+     "median": "15:38",
+     "p90": "15:52",
+     "median_min": 38.0
+    },
+    "W4_fixed315": {
+     "p10": "15:32",
+     "median": "15:36",
+     "p90": "15:47",
+     "median_min": 36.3
+    },
+    "W5_models": {
+     "p10": "15:32",
+     "median": "15:36",
+     "p90": "15:46",
+     "median_min": 35.9
+    },
+    "W6_surge_obs": {
+     "p10": "15:36",
+     "median": "15:46",
+     "p90": "15:59",
+     "median_min": 45.9
+    },
+    "W7_surge_315": {
+     "p10": "15:37",
+     "median": "15:46",
+     "p90": "16:00",
+     "median_min": 46.0
+    }
+   },
+   "runs_ros_ge_11kmh": {
+    "p10": "15:32",
+    "median": "15:35",
+    "p90": "15:39",
+    "median_min": 34.6
+   },
+   "share_weight_before_1537": 0.476,
+   "share_weight_decline_before_1537": 0.263
+  },
+  "Range 15 (RSO)": {
+   "weight": {
+    "p10": "15:35",
+    "median": "15:40",
+    "p90": "15:57",
+    "median_min": 40.1
+   },
+   "weight_decline": {
+    "p10": "15:31",
+    "median": "15:41",
+    "p90": "15:47",
+    "median_min": 40.7
+   },
+   "by_ros_mult": {
+    "0.5": {
+     "p10": "15:47",
+     "median": "15:55",
+     "p90": "16:07",
+     "median_min": 55.4
+    },
+    "1.0": {
+     "p10": "15:37",
+     "median": "15:42",
+     "p90": "15:49",
+     "median_min": 42.0
+    },
+    "1.25": {
+     "p10": "15:35",
+     "median": "15:39",
+     "p90": "15:45",
+     "median_min": 38.9
+    },
+    "1.5": {
+     "p10": "15:34",
+     "median": "15:37",
+     "p90": "15:43",
+     "median_min": 37.2
+    },
+    "1.75": {
+     "p10": "15:33",
+     "median": "15:36",
+     "p90": "15:40",
+     "median_min": 35.6
+    }
+   },
+   "by_schedule": {
+    "W1_czwn_obs": {
+     "p10": "15:35",
+     "median": "15:40",
+     "p90": "15:58",
+     "median_min": 39.6
+    },
+    "W2_fixed300": {
+     "p10": "15:35",
+     "median": "15:40",
+     "p90": "15:56",
+     "median_min": 39.6
+    },
+    "W3_fixed310": {
+     "p10": "15:35",
+     "median": "15:40",
+     "p90": "15:58",
+     "median_min": 40.1
+    },
+    "W4_fixed315": {
+     "p10": "15:33",
+     "median": "15:38",
+     "p90": "15:51",
+     "median_min": 37.7
+    },
+    "W5_models": {
+     "p10": "15:34",
+     "median": "15:39",
+     "p90": "15:55",
+     "median_min": 39.2
+    },
+    "W6_surge_obs": {
+     "p10": "15:37",
+     "median": "15:50",
+     "p90": "16:06",
+     "median_min": 49.7
+    },
+    "W7_surge_315": {
+     "p10": "15:40",
+     "median": "15:48",
+     "p90": "16:03",
+     "median_min": 48.4
+    }
+   },
+   "runs_ros_ge_11kmh": {
+    "p10": "15:33",
+    "median": "15:37",
+    "p90": "15:42",
+    "median_min": 36.5
+   },
+   "share_weight_before_1537": 0.276,
+   "share_weight_decline_before_1537": 0.189
+  },
+  "Road head": {
+   "weight": {
+    "p10": "15:34",
+    "median": "15:39",
+    "p90": "15:55",
+    "median_min": 39.4
+   },
+   "weight_decline": {
+    "p10": "15:31",
+    "median": "15:41",
+    "p90": "15:46",
+    "median_min": 40.6
+   },
+   "by_ros_mult": {
+    "0.5": {
+     "p10": "15:46",
+     "median": "15:54",
+     "p90": "16:05",
+     "median_min": 54.1
+    },
+    "1.0": {
+     "p10": "15:37",
+     "median": "15:41",
+     "p90": "15:48",
+     "median_min": 41.2
+    },
+    "1.25": {
+     "p10": "15:35",
+     "median": "15:38",
+     "p90": "15:44",
+     "median_min": 38.4
+    },
+    "1.5": {
+     "p10": "15:34",
+     "median": "15:37",
+     "p90": "15:42",
+     "median_min": 36.7
+    },
+    "1.75": {
+     "p10": "15:33",
+     "median": "15:35",
+     "p90": "15:40",
+     "median_min": 35.4
+    }
+   },
+   "by_schedule": {
+    "W1_czwn_obs": {
+     "p10": "15:34",
+     "median": "15:38",
+     "p90": "15:54",
+     "median_min": 38.5
+    },
+    "W2_fixed300": {
+     "p10": "15:34",
+     "median": "15:38",
+     "p90": "15:53",
+     "median_min": 38.4
+    },
+    "W3_fixed310": {
+     "p10": "15:35",
+     "median": "15:40",
+     "p90": "15:56",
+     "median_min": 39.7
+    },
+    "W4_fixed315": {
+     "p10": "15:33",
+     "median": "15:38",
+     "p90": "15:51",
+     "median_min": 37.8
+    },
+    "W5_models": {
+     "p10": "15:34",
+     "median": "15:38",
+     "p90": "15:52",
+     "median_min": 38.1
+    },
+    "W6_surge_obs": {
+     "p10": "15:37",
+     "median": "15:49",
+     "p90": "16:03",
+     "median_min": 48.7
+    },
+    "W7_surge_315": {
+     "p10": "15:40",
+     "median": "15:48",
+     "p90": "16:03",
+     "median_min": 48.3
+    }
+   },
+   "runs_ros_ge_11kmh": {
+    "p10": "15:33",
+    "median": "15:36",
+    "p90": "15:41",
+    "median_min": 36.1
+   },
+   "share_weight_before_1537": 0.313,
+   "share_weight_decline_before_1537": 0.185
+  },
+  "Range 2 point (OSM, v4)": {
+   "weight": {
+    "p10": "15:31",
+    "median": "15:34",
+    "p90": "15:43",
+    "median_min": 34.5
+   },
+   "weight_decline": {
+    "p10": "15:29",
+    "median": "15:36",
+    "p90": "15:39",
+    "median_min": 35.6
+   },
+   "by_ros_mult": {
+    "0.5": {
+     "p10": "15:38",
+     "median": "15:42",
+     "p90": "15:50",
+     "median_min": 42.4
+    },
+    "1.0": {
+     "p10": "15:32",
+     "median": "15:35",
+     "p90": "15:40",
+     "median_min": 35.1
+    },
+    "1.25": {
+     "p10": "15:31",
+     "median": "15:34",
+     "p90": "15:37",
+     "median_min": 33.9
+    },
+    "1.5": {
+     "p10": "15:30",
+     "median": "15:33",
+     "p90": "15:36",
+     "median_min": 33.0
+    },
+    "1.75": {
+     "p10": "15:30",
+     "median": "15:32",
+     "p90": "15:35",
+     "median_min": 32.1
+    }
+   },
+   "by_schedule": {
+    "W1_czwn_obs": {
+     "p10": "15:31",
+     "median": "15:34",
+     "p90": "15:42",
+     "median_min": 34.4
+    },
+    "W2_fixed300": {
+     "p10": "15:31",
+     "median": "15:34",
+     "p90": "15:43",
+     "median_min": 34.2
+    },
+    "W3_fixed310": {
+     "p10": "15:31",
+     "median": "15:35",
+     "p90": "15:43",
+     "median_min": 34.6
+    },
+    "W4_fixed315": {
+     "p10": "15:30",
+     "median": "15:34",
+     "p90": "15:40",
+     "median_min": 33.6
+    },
+    "W5_models": {
+     "p10": "15:31",
+     "median": "15:34",
+     "p90": "15:42",
+     "median_min": 34.1
+    },
+    "W6_surge_obs": {
+     "p10": "15:32",
+     "median": "15:40",
+     "p90": "15:52",
+     "median_min": 39.6
+    },
+    "W7_surge_315": {
+     "p10": "15:33",
+     "median": "15:40",
+     "p90": "15:51",
+     "median_min": 40.1
+    }
+   },
+   "runs_ros_ge_11kmh": {
+    "p10": "15:30",
+    "median": "15:33",
+    "p90": "15:35",
+    "median_min": 32.6
+   },
+   "share_weight_before_1537": 0.705,
+   "share_weight_decline_before_1537": 0.804
+  }
+ },
+ "by_factor": {
+  "case": {
+   "v4a_2x_lb3.0_0400": {
+    "weight": 0.257,
+    "weight_decline": 0.293,
+    "J_max": 0.5348
+   },
+   "v4b_2x_lb3.0_0500": {
+    "weight": 0.248,
+    "weight_decline": 0.288,
+    "J_max": 0.5313
+   },
+   "v4c_1.5x_lb1.5_0600": {
+    "weight": 0.246,
+    "weight_decline": 0.157,
+    "J_max": 0.5364
+   },
+   "v4d_3x_lb3.0_0630": {
+    "weight": 0.248,
+    "weight_decline": 0.262,
+    "J_max": 0.5317
+   }
+  },
+  "front": {
+   "15:27": {
+    "weight": 0.334,
+    "weight_decline": 0.149,
+    "J_max": 0.5364
+   },
+   "15:29": {
+    "weight": 0.333,
+    "weight_decline": 0.323,
+    "J_max": 0.536
+   },
+   "15:31": {
+    "weight": 0.332,
+    "weight_decline": 0.529,
+    "J_max": 0.5362
+   }
+  },
+  "schedule": {
+   "W1_czwn_obs": {
+    "weight": 0.122,
+    "weight_decline": 0.045,
+    "J_max": 0.4886
+   },
+   "W2_fixed300": {
+    "weight": 0.127,
+    "weight_decline": 0.056,
+    "J_max": 0.4834
+   },
+   "W3_fixed310": {
+    "weight": 0.213,
+    "weight_decline": 0.267,
+    "J_max": 0.5225
+   },
+   "W4_fixed315": {
+    "weight": 0.256,
+    "weight_decline": 0.57,
+    "J_max": 0.5364
+   },
+   "W5_models": {
+    "weight": 0.124,
+    "weight_decline": 0.062,
+    "J_max": 0.4821
+   },
+   "W6_surge_obs": {
+    "weight": 0.053,
+    "weight_decline": 0.001,
+    "J_max": 0.4762
+   },
+   "W7_surge_315": {
+    "weight": 0.105,
+    "weight_decline": 0.0,
+    "J_max": 0.5082
+   }
+  },
+  "fuel": {
+   "O-1a": {
+    "weight": 0.511,
+    "weight_decline": 0.478,
+    "J_max": 0.5364
+   },
+   "O-1b": {
+    "weight": 0.489,
+    "weight_decline": 0.522,
+    "J_max": 0.5362
+   }
+  },
+  "ros_mult": {
+   "0.5": {
+    "weight": 0.225,
+    "weight_decline": 0.06,
+    "J_max": 0.5362
+   },
+   "1.0": {
+    "weight": 0.204,
+    "weight_decline": 0.242,
+    "J_max": 0.536
+   },
+   "1.25": {
+    "weight": 0.196,
+    "weight_decline": 0.213,
+    "J_max": 0.5362
+   },
+   "1.5": {
+    "weight": 0.19,
+    "weight_decline": 0.176,
+    "J_max": 0.536
+   },
+   "1.75": {
+    "weight": 0.186,
+    "weight_decline": 0.309,
+    "J_max": 0.5364
+   }
+  },
+  "spring_factor": {
+   "0.5": {
+    "weight": 0.494,
+    "weight_decline": 0.822,
+    "J_max": 0.5194
+   },
+   "0.75": {
+    "weight": 0.506,
+    "weight_decline": 0.178,
+    "J_max": 0.5364
+   }
+  },
+  "shape": {
+   "gusty": {
+    "weight": 0.414,
+    "weight_decline": 0.166,
+    "J_max": 0.502
+   },
+   "steady": {
+    "weight": 0.586,
+    "weight_decline": 0.834,
+    "J_max": 0.5364
+   }
+  }
+ },
+ "implied_post_front_ros_kmh": {
+  "weight": {
+   "p10": 3.86,
+   "median": 9.75,
+   "p90": 15.4
+  },
+  "weight_decline": {
+   "p10": 7.03,
+   "median": 10.55,
+   "p90": 16.31
+  },
+  "share_weight_ge_11": 0.399
+ },
+ "v5_comparison": {
+  "Range 2 (RSO)": {
+   "v5": {
+    "median": "15:39",
+    "p10": "15:34",
+    "p90": "15:51"
+   },
+   "v5_goes": {
+    "median": "15:44",
+    "p10": "15:35",
+    "p90": "15:52"
+   },
+   "v52": {
+    "p10": "15:33",
+    "median": "15:37",
+    "p90": "15:50",
+    "median_min": 37.3
+   },
+   "v52_decline": {
+    "p10": "15:31",
+    "median": "15:39",
+    "p90": "15:44",
+    "median_min": 38.9
+   }
+  },
+  "Range 15 (RSO)": {
+   "v5": {
+    "median": "15:42",
+    "p10": "15:36",
+    "p90": "15:58"
+   },
+   "v5_goes": {
+    "median": "15:48",
+    "p10": "15:38",
+    "p90": "16:02"
+   },
+   "v52": {
+    "p10": "15:35",
+    "median": "15:40",
+    "p90": "15:57",
+    "median_min": 40.1
+   },
+   "v52_decline": {
+    "p10": "15:31",
+    "median": "15:41",
+    "p90": "15:47",
+    "median_min": 40.7
+   }
+  },
+  "Road head": {
+   "v5": {
+    "median": "15:42",
+    "p10": "15:36",
+    "p90": "15:56"
+   },
+   "v5_goes": {
+    "median": "15:47",
+    "p10": "15:37",
+    "p90": "15:59"
+   },
+   "v52": {
+    "p10": "15:34",
+    "median": "15:39",
+    "p90": "15:55",
+    "median_min": 39.4
+   },
+   "v52_decline": {
+    "p10": "15:31",
+    "median": "15:41",
+    "p90": "15:46",
+    "median_min": 40.6
+   }
+  },
+  "Range 2 point (OSM, v4)": {
+   "v5": {
+    "median": "15:36",
+    "p10": "15:32",
+    "p90": "15:43"
+   },
+   "v5_goes": {
+    "median": "15:39",
+    "p10": "15:33",
+    "p90": "15:46"
+   },
+   "v52": {
+    "p10": "15:31",
+    "median": "15:34",
+    "p90": "15:43",
+    "median_min": 34.5
+   },
+   "v52_decline": {
+    "p10": "15:29",
+    "median": "15:36",
+    "p90": "15:39",
+    "median_min": 35.6
+   }
+  }
+ },
+ "free_run_stop_time": {
+  "weight": {
+   "p10": "15:43",
+   "median": "15:54",
+   "p90": "16:33",
+   "median_min": 54.3
+  },
+  "weight_decline": {
+   "p10": "15:39",
+   "median": "15:58",
+   "p90": "16:14",
+   "median_min": 57.7
+  }
+ },
+ "best_runs": [
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:27|W4_fixed315|O-1a|x1.75|sb0.75|steady",
+   "jaccard": 0.5364,
+   "head_ros_kmh_mean_0_30": 12.32,
+   "stop_time": "15:43",
+   "arr_scar|Range 2 (RSO)": 31.51,
+   "arr_scar|Range 15 (RSO)": 32.51,
+   "arr_scar|Road head": 32.35,
+   "arr_scar|Range 2 point (OSM, v4)": 29.46
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:27|W4_fixed315|O-1b|x0.5|sb0.75|steady",
+   "jaccard": 0.5362,
+   "head_ros_kmh_mean_0_30": 4.66,
+   "stop_time": "16:11",
+   "arr_scar|Range 2 (RSO)": 40.19,
+   "arr_scar|Range 15 (RSO)": 42.86,
+   "arr_scar|Road head": 42.4,
+   "arr_scar|Range 2 point (OSM, v4)": 34.83
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:31|W4_fixed315|O-1b|x0.5|sb0.75|steady",
+   "jaccard": 0.5362,
+   "head_ros_kmh_mean_0_30": 4.65,
+   "stop_time": "16:15",
+   "arr_scar|Range 2 (RSO)": 43.54,
+   "arr_scar|Range 15 (RSO)": 46.21,
+   "arr_scar|Road head": 46.44,
+   "arr_scar|Range 2 point (OSM, v4)": 38.85
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:31|W4_fixed315|O-1a|x0.5|sb0.75|steady",
+   "jaccard": 0.5362,
+   "head_ros_kmh_mean_0_30": 3.51,
+   "stop_time": "16:30",
+   "arr_scar|Range 2 (RSO)": 47.87,
+   "arr_scar|Range 15 (RSO)": 51.42,
+   "arr_scar|Road head": 51.74,
+   "arr_scar|Range 2 point (OSM, v4)": 41.68
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:27|W4_fixed315|O-1b|x1.25|sb0.75|steady",
+   "jaccard": 0.5362,
+   "head_ros_kmh_mean_0_30": 11.65,
+   "stop_time": "15:44",
+   "arr_scar|Range 2 (RSO)": 31.8,
+   "arr_scar|Range 15 (RSO)": 32.86,
+   "arr_scar|Road head": 32.7,
+   "arr_scar|Range 2 point (OSM, v4)": 29.64
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:27|W4_fixed315|O-1b|x1.5|sb0.75|steady",
+   "jaccard": 0.536,
+   "head_ros_kmh_mean_0_30": 13.98,
+   "stop_time": "15:41",
+   "arr_scar|Range 2 (RSO)": 30.88,
+   "arr_scar|Range 15 (RSO)": 31.75,
+   "arr_scar|Road head": 31.62,
+   "arr_scar|Range 2 point (OSM, v4)": 29.07
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:27|W4_fixed315|O-1a|x1.25|sb0.75|steady",
+   "jaccard": 0.536,
+   "head_ros_kmh_mean_0_30": 8.8,
+   "stop_time": "15:50",
+   "arr_scar|Range 2 (RSO)": 33.62,
+   "arr_scar|Range 15 (RSO)": 35.02,
+   "arr_scar|Road head": 34.79,
+   "arr_scar|Range 2 point (OSM, v4)": 30.77
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:29|W4_fixed315|O-1a|x0.5|sb0.75|steady",
+   "jaccard": 0.536,
+   "head_ros_kmh_mean_0_30": 3.52,
+   "stop_time": "16:28",
+   "arr_scar|Range 2 (RSO)": 45.86,
+   "arr_scar|Range 15 (RSO)": 50.33,
+   "arr_scar|Road head": 49.71,
+   "arr_scar|Range 2 point (OSM, v4)": 39.66
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:27|W4_fixed315|O-1b|x1.0|sb0.75|steady",
+   "jaccard": 0.536,
+   "head_ros_kmh_mean_0_30": 9.32,
+   "stop_time": "15:48",
+   "arr_scar|Range 2 (RSO)": 33.2,
+   "arr_scar|Range 15 (RSO)": 34.52,
+   "arr_scar|Road head": 34.31,
+   "arr_scar|Range 2 point (OSM, v4)": 30.51
+  },
+  {
+   "run": "v4c_1.5x_lb1.5_0600|15:27|W4_fixed315|O-1a|x1.0|sb0.75|steady",
+   "jaccard": 0.536,
+   "head_ros_kmh_mean_0_30": 7.04,
+   "stop_time": "15:55",
+   "arr_scar|Range 2 (RSO)": 35.47,
+   "arr_scar|Range 15 (RSO)": 37.22,
+   "arr_scar|Road head": 36.93,
+   "arr_scar|Range 2 point (OSM, v4)": 31.91
+  }
+ ]
+}
